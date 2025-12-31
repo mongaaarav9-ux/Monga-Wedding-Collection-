@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MONGA WEDDING COLLECTION</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --royal:#0f2a44;
+    --blue:#1f4f7a;
+    --gold:#d4af37;
+    --light:#f4f8fc;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:#222;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,var(--royal),var(--blue));
+    color:var(--gold);
+    padding:28px 15px;
+    text-align:center;
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+/* NAV */
+nav{
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:14px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--royal);
+    font-weight:600;
+}
+
+/* SLIDER */
+.hero-slider{
+    position:relative;
+    width:100%;
+    height:55vh;
+    overflow:hidden;
+    background:#000;
+}
+
+.slide{
+    position:absolute;
+    inset:0;
+    background:no-repeat center / contain;
+    opacity:0;
+    transition:opacity 1s ease;
+}
+
+.slide.active{ opacity:1; }
+
+.slide-content{
+    position:absolute;
+    bottom:15%;
+    left:7%;
+    color:#fff;
+}
+
+.slide-content h1{
+    font-size:40px;
+    color:var(--gold);
+    text-shadow:0 4px 10px rgba(0,0,0,.7);
+}
+
+.slide-content p{
+    font-size:18px;
+    text-shadow:0 3px 8px rgba(0,0,0,.7);
+}
+
+/* SLIDER BUTTONS */
+.slider-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,.6);
+    color:var(--gold);
+    border:none;
+    font-size:30px;
+    padding:8px 14px;
+    cursor:pointer;
+    border-radius:50%;
+}
+
+.prev{ left:15px; }
+.next{ right:15px; }
+
+/* DOTS */
+.dots{
+    position:absolute;
+    bottom:15px;
+    width:100%;
+    text-align:center;
+}
+
+.dots span{
+    width:10px;
+    height:10px;
+    background:#fff;
+    display:inline-block;
+    border-radius:50%;
+    margin:0 4px;
+    opacity:.4;
+    cursor:pointer;
+}
+
+.dots span.active{
+    background:var(--gold);
+    opacity:1;
+}
+
+/* HERO */
+.hero{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:34px;
+    color:var(--royal);
+}
+
+.hero p{
+    font-size:19px;
+    max-width:700px;
+    margin:auto;
+}
+
+/* TITLES */
+.section-title{
+    text-align:center;
+    font-size:30px;
+    margin:50px 0 25px;
+    color:var(--royal);
+}
+
+/* CATEGORIES */
+.category-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    padding:20px 40px 60px;
+}
+
+.category-box{
+    background:#fff;
+    padding:30px;
+    border-radius:16px;
+    text-align:center;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.category-box:hover{
+    transform:translateY(-8px);
+    background:var(--royal);
+    color:var(--gold);
+}
+
+/* ABOUT */
+.long-section{
+    max-width:900px;
+    background:#fff;
+    margin:40px auto;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.long-section h3{
+    color:var(--royal);
+    margin-top:20px;
+}
+
+/* CONTACT */
+.contact{
+    background:linear-gradient(135deg,var(--royal),var(--blue));
+    color:var(--gold);
+    text-align:center;
+    padding:45px 20px;
+}
+
+/* FOOTER */
+footer{
+    background:#0b1d2e;
+    color:#ddd;
+    text-align:center;
+    padding:16px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25d366;
+    color:#fff;
+    padding:14px 20px;
+    border-radius:50px;
+    font-weight:600;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    z-index:999;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    header{ font-size:24px; }
+    .hero-slider{ height:38vh; }
+    .slide-content h1{ font-size:24px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>MONGA WEDDING COLLECTION</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Bridal Wear</a>
+    <a href="#">Groom Wear</a>
+    <a href="#">Jewellery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero-slider">
+    <div class="slide active" style="background-image:url('IMG_20251227_152123.jpg')">
+        <div class="slide-content">
+            <h1>Wedding Jewellery</h1>
+            <p>Luxury that shines forever</p>
+        </div>
+    </div>
+
+    <div class="slide" style="background-image:url('IMG_20251230_154856.jpg')">
+        <div class="slide-content">
+            <h1>Royal Wedding Collection</h1>
+            <p>For Your Special Day</p>
+        </div>
+    </div>
+
+    <div class="slide" style="background-image:url('IMG_20251230_154356.jpg')"></div>
+    <div class="slide" style="background-image:url('IMG_20251230_154413.jpg')"></div>
+
+    <button class="slider-btn prev">&#10094;</button>
+    <button class="slider-btn next">&#10095;</button>
+    <div class="dots"></div>
+</section>
+
+<section class="hero">
+    <h1>Premium Royal Wedding Fashion</h1>
+    <p>Designed with elegance, crafted with tradition.</p>
+</section>
+
+<h2 class="section-title">Our Wedding Categories</h2>
+
+<section class="category-container">
+    <div class="category-box">Bridal Lehenga</div>
+    <div class="category-box">Groom Sherwani</div>
+    <div class="category-box">Wedding Jewellery</div>
+    <div class="category-box">Engagement Wear</div>
+    <div class="category-box">Mehndi & Haldi</div>
+    <div class="category-box">Family Dresses</div>
+</section>
+
+<h2 class="section-title">About Monga Wedding Collection</h2>
+
+<section class="long-section">
+    <h3>Who We Are</h3>
+    <p>
+        MONGA Wedding Collection ek trusted wedding fashion brand hai jahan aapko 
+        bridal lehengas, groom sherwanis, jewellery sets, aur wedding outfits ki 
+        premium range milti hai. Hum high-quality materials, elegant designs aur 
+        traditional craftmanship rent par par focus karte hain.
+    </p>
+
+    <h3>What We Provide</h3>
+    <p>
+        Humari collection har wedding function ke liye perfect hai — jaise engagement, 
+        haldi, mehndi, sangeet aur reception. Har outfit carefully designed hota hai 
+        taaki aapki personality ko match kare.
+    </p>
+
+    <h3>Why Customers Choose Monga</h3>
+    <p>
+        ✔ High-quality fabric <br>
+        ✔ Trendy & traditional designs <br>
+        ✔ Budget-friendly options <br>
+        ✔ Custom fitting available <br>
+        ✔ Premium packaging
+    </p>
+
+    <h3>Our Guarantee</h3>
+    <p>
+        Hum ensure karte hain ki har product quality-tested ho aur aap ko best 
+        wedding experience de. Aap ka satisfaction hamare liye sabse important hai.
+    </p>
+</section>
+
+<section class="contact">
+    📍 Saharanpur, UP<br>
+    📞 +91 7300760606<br>
+    ✉ Sdpmonga@gmail.com
+</section>
+
+<footer>
+    © 2025 Monga Wedding Collection • All Rights Reserved
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/917300760606?text=Hello%20I%20want%20to%20enquire%20about%20wedding%20collection"
+target="_blank">
+💬 WhatsApp Enquiry
+</a>
+
+<script>
+const slides=document.querySelectorAll('.slide');
+const dotsBox=document.querySelector('.dots');
+let current=0;
+
+slides.forEach((_,i)=>{
+    const dot=document.createElement('span');
+    if(i===0) dot.classList.add('active');
+    dotsBox.appendChild(dot);
+});
+
+const dots=document.querySelectorAll('.dots span');
+
+function showSlide(i){
+    slides.forEach(s=>s.classList.remove('active'));
+    dots.forEach(d=>d.classList.remove('active'));
+    slides[i].classList.add('active');
+    dots[i].classList.add('active');
+    current=i;
+}
+
+document.querySelector('.next').onclick=()=>showSlide((current+1)%slides.length);
+document.querySelector('.prev').onclick=()=>showSlide((current-1+slides.length)%slides.length);
+dots.forEach((d,i)=>d.onclick=()=>showSlide(i));
+
+setInterval(()=>showSlide((current+1)%slides.length),5000);
+</script>
+
+</body>
+</html>
